@@ -26,3 +26,7 @@
 19. [Standards & Best Practices](./Section-006-Governance-Compliance-and-Auditing/006-019-Video-Standards-and-Best-Practices/)
 20. [Risk Management in PKI](./Section-006-Governance-Compliance-and-Auditing/006-020-Video-Risk-Management-in-PKI/)
 21. [Auditing & Logging](./Section-006-Governance-Compliance-and-Auditing/006-021-Video-Auditing-and-Logging/)
+## [Section 7: Advanced Topics & Future Trends](./Section-007-Advanced-Topics-and-Future-Trends/)
+22. [Decentralized PKI & Web of Trust](./Section-007-Advanced-Topics-and-Future-Trends/007-022-Video-Decentralized-PKI-and-Web-of-Trust/)
+23. [Post-Quantum Cryptography & PKI](./Section-007-Advanced-Topics-and-Future-Trends/007-023-Video-Post-Quantum-Cryptography-and-PKI/)
+24. [PKI in IoT & Embedded Systems](./Section-007-Advanced-Topics-and-Future-Trends/007-024-Video-PKI-in-IoT-and-Embedded-Systems/)
