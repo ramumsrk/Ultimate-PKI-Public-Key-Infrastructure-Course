@@ -12,3 +12,8 @@
 8. [Requesting & Issuing Certificates](./Section-003-Certificate-Lifecycle/003-008-Video-Requesting-and-Issuing-Certificates/)
 9. [Renewal & Revocation Processes](./Section-003-Certificate-Lifecycle/003-009-Video-Renewal-and-Revocation-Processes/)
 10. [Secure Key Storage](./Section-003-Certificate-Lifecycle/003-010-Video-Secure-Key-Storage/)
+## [Section 4: PKI Operations & Management](./Section-004-PKI-Operations-and-Management/)
+11. [Certificate Policy & Practice Statements](./Section-004-PKI-Operations-and-Management/004-011-Video-Certificate-Policy-and-Practice-Statements/)
+12. [Trust Models & Deployment](./Section-004-PKI-Operations-and-Management/004-012-Video-Trust-Models-and-Deployment/)
+13. [Automating Certificate Management](./Section-004-PKI-Operations-and-Management/004-013-Video-Automating-Certificate-Management/)
+14. [Scaling & High Availability](./Section-004-PKI-Operations-and-Management/004-014-Video-Scaling-and-High-Availability/)
