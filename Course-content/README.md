@@ -17,3 +17,8 @@
 12. [Trust Models & Deployment](./Section-004-PKI-Operations-and-Management/004-012-Video-Trust-Models-and-Deployment/)
 13. [Automating Certificate Management](./Section-004-PKI-Operations-and-Management/004-013-Video-Automating-Certificate-Management/)
 14. [Scaling & High Availability](./Section-004-PKI-Operations-and-Management/004-014-Video-Scaling-and-High-Availability/)
+## [Section 5: Practical PKI Applications](./Section-005-Practical-PKI-Applications/)
+15. [SSL/TLS for Web Security](./Section-005-Practical-PKI-Applications/005-015-Video-SSL-TLS-for-Web-Security/)
+16. [Email Encryption & Signing (S/MIME)](./Section-005-Practical-PKI-Applications/005-016-Video-Email-Encryption-and-Signing-S-MIME/)
+17. [Code Signing & Software Integrity](./Section-005-Practical-PKI-Applications/005-017-Video-Code-Signing-and-Software-Integrity/)
+18. [VPN & Wireless Authentication](./Section-005-Practical-PKI-Applications/005-018-Video-VPN-and-Wireless-Authentication/)
