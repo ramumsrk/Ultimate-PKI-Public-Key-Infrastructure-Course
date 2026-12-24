@@ -1,0 +1,3 @@
+# ignore files with extension `.txt' in `/Resources/'
+# directory anywhere in worktree
+**/Resources/*.txt
