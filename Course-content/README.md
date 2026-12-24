@@ -3,3 +3,8 @@
 1. [What Is Public Key Infrastructure?](./Section-001-Foundations-of-PKI/001-001-Video-What-Is-Public-Key-Infrastructure/)
 2. [PKI Terminology & Architecture](./Section-001-Foundations-of-PKI/001-002-Video-PKI-Terminology-and-Architecture/)
 3. [Why PKI Matters Today](./Section-001-Foundations-of-PKI/001-003-Video-Why-PKI-Matters-Today/)
+## [Section 2: Core Components](./Section-002-Core-Components/)
+4. [Certificate Authorities (CAs)](./Section-002-Core-Components/002-004-Video-Certificate-Authorities-CAs/)
+5. [Registration Authorities (RAs)](./Section-002-Core-Components/002-005-Video-Registration-Authorities/)
+6. [Digital Certificates & Key Pairs](./Section-002-Core-Components/002-006-Video-Digital-Certificates-and-Key-Pairs/)
+7. [Revocation: CRLs & OCSP](./Section-002-Core-Components/002-007-Video-CRLs-and-OCSP/)
