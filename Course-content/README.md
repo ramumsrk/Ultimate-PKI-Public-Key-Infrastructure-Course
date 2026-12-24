@@ -8,3 +8,7 @@
 5. [Registration Authorities (RAs)](./Section-002-Core-Components/002-005-Video-Registration-Authorities/)
 6. [Digital Certificates & Key Pairs](./Section-002-Core-Components/002-006-Video-Digital-Certificates-and-Key-Pairs/)
 7. [Revocation: CRLs & OCSP](./Section-002-Core-Components/002-007-Video-CRLs-and-OCSP/)
+## [Section 3: Certificate Lifecycle](./Section-003-Certificate-Lifecycle/)
+8. [Requesting & Issuing Certificates](./Section-003-Certificate-Lifecycle/003-008-Video-Requesting-and-Issuing-Certificates/)
+9. [Renewal & Revocation Processes](./Section-003-Certificate-Lifecycle/003-009-Video-Renewal-and-Revocation-Processes/)
+10. [Secure Key Storage](./Section-003-Certificate-Lifecycle/003-010-Video-Secure-Key-Storage/)
