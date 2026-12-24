@@ -22,3 +22,7 @@
 16. [Email Encryption & Signing (S/MIME)](./Section-005-Practical-PKI-Applications/005-016-Video-Email-Encryption-and-Signing-S-MIME/)
 17. [Code Signing & Software Integrity](./Section-005-Practical-PKI-Applications/005-017-Video-Code-Signing-and-Software-Integrity/)
 18. [VPN & Wireless Authentication](./Section-005-Practical-PKI-Applications/005-018-Video-VPN-and-Wireless-Authentication/)
+## [Section 6: Governance , Compliance & Auditing](./Section-006-Governance-Compliance-and-Auditing/)
+19. [Standards & Best Practices](./Section-006-Governance-Compliance-and-Auditing/006-019-Video-Standards-and-Best-Practices/)
+20. [Risk Management in PKI](./Section-006-Governance-Compliance-and-Auditing/006-020-Video-Risk-Management-in-PKI/)
+21. [Auditing & Logging](./Section-006-Governance-Compliance-and-Auditing/006-021-Video-Auditing-and-Logging/)
